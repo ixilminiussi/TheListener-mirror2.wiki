@@ -7,7 +7,7 @@ _It is still heavily WIP, and the current version in the editor is a first versi
 
 ## Guides :
 
-[How to use it as an artist](SAS-CreateAPreset)
+[How to use it as an artist](SAS‐CreateAPreset)
 
 [How to use it in gameplay](SAS-CallItInGameplay)
 
