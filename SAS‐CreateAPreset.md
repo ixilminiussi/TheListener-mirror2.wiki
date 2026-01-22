@@ -21,7 +21,7 @@ The first section allow you to switch between existing sections and create new o
 
 **To switch to an already existing section, click the black box, a list will show up,**
 
-<img width="571" height="405" alt="image" src="https://github.com/user-attachments/assets/5fdd17ed-25a2-4904-aa1f-b90646883ee9" />
+<img width="285" height="202" alt="image" src="https://github.com/user-attachments/assets/5fdd17ed-25a2-4904-aa1f-b90646883ee9" />
 
 then just click on the one you want to test.
 
