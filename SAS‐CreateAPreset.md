@@ -6,7 +6,7 @@ You will need to make sure that you level contain the SAS BP (`/All/Game/super-a
 
 To Create and display presets, you will nee to run the EUW (EditorUtilyWidget), located at `/All/Game/super-adjustable-sky/Tool/EUW_PresetSaver`
 
-<img width="503" height="897" alt="image" src="https://github.com/user-attachments/assets/b4ce9baa-cf50-415f-a0b4-158014bb2c04" />
+<img width="251" height="448" alt="image" src="https://github.com/user-attachments/assets/b4ce9baa-cf50-415f-a0b4-158014bb2c04" />
 
 
 ## Lighting
