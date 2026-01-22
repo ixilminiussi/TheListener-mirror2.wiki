@@ -15,7 +15,7 @@ To Create and display presets, you will nee to run the EUW (EditorUtilyWidget), 
 
 Once the EUW opened you will need to dock tw windows somwere on your screen.
 
-<img width="520" height="912" alt="image" src="https://github.com/user-attachments/assets/03258892-972c-47a3-9d0e-60c726f1e5b8" />
+<img width="260" height="456" alt="image" src="https://github.com/user-attachments/assets/03258892-972c-47a3-9d0e-60c726f1e5b8" />
 
 The first section allow you to switch between existing sections and create new ones.
 
