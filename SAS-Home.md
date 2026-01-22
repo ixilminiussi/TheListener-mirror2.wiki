@@ -17,7 +17,6 @@ This tool work by saving [Sky Presets](SAS-SkyPresets) with a name in a data tab
 
 Because of the the possibilitys are more limited.
 
-[Technical Breakdown](SAS-TechnicalBreakdown)
 
 
 
