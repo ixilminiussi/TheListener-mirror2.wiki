@@ -14,9 +14,8 @@ _More settings can be added on demande, ask me (Albedo)_
 
 * Precipitation - Float - (r: 0:inf) Ammont of thing falling from the sky (See with fx artists)
 
-_Note : i strongly recommand doing a meeting with all the FX artist to see if this value should have a normal range of 0-100 or 0-1.
-Currently the setting is multiplied by 100 before being passed to the FXs (to fit a 0-1 range and match niagara spawn rate)
-_
+_Note : i strongly recommand doing a meeting with all the FX artist to see if this value should have a normal range of 0-100 or 0-1. Currently the setting is multiplied by 100 before being passed to the FXs (to fit a 0-1 range and match niagara spawn rate)_
+
 
 
 
